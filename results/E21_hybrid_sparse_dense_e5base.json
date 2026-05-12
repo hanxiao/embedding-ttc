@@ -1,0 +1,11 @@
+{
+  "e5-base/NFCorpus": {
+    "n_q": 323,
+    "pure_dense_baseline": 0.35564522912968266,
+    "hybrid_bm25_dense": 0.33981506679325885,
+    "hybrid_bm25_softcentroid": 0.339301004534873,
+    "delta_hybrid_dense": -1.5830162336423819,
+    "delta_hybrid_softcentroid": -1.63442245948097,
+    "delta_softcentroid_over_hybrid_dense": -0.051406225838588324
+  }
+}

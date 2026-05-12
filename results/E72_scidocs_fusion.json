@@ -1,0 +1,17 @@
+{
+  "task": "SCIDOCS (held-out, full-BEIR)",
+  "encoder": "e5-base-v2",
+  "n_q": 1000,
+  "n_d": 25657,
+  "fusion_w": 0.1,
+  "dense_baseline": 0.1864127253832349,
+  "BM25_baseline": 0.13661928271237905,
+  "dense_softcentroid": 0.19182850391294853,
+  "dense_softcentroid_BM25_fusion": 0.1981293307411835,
+  "delta_SC_vs_base_pp": 0.5415778529713644,
+  "p_SC_vs_base": 0.0162,
+  "delta_fusion_vs_base_pp": 1.1716605357948606,
+  "p_fusion_vs_base": 0.0001,
+  "delta_fusion_vs_SC_pp": 0.6300826828234962,
+  "p_fusion_vs_SC": 0.0042
+}

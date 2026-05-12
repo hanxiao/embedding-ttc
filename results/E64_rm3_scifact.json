@@ -1,0 +1,14 @@
+{
+  "task": "SciFact",
+  "variant": "e5-base",
+  "n_q": 300,
+  "dense_baseline": 0.7204194162391754,
+  "bm25_only": 0.5597016150134456,
+  "best_rm3": 0.5544099959317832,
+  "best_rm3_config": {
+    "K_prf": 5,
+    "num_expand": 20,
+    "lambda": 0.6
+  },
+  "rm3_lift_vs_bm25": -0.005291619081662424
+}

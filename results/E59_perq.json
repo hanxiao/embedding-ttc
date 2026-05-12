@@ -1,0 +1,75 @@
+{
+  "task": "NFCorpus",
+  "encoders": {
+    "e5-small": {
+      "n_eval": 229,
+      "sc_better_pct": 40.61135371179039,
+      "scf_better_pct": 50.65502183406114,
+      "scf_vs_sc_better_pct": 40.61135371179039,
+      "sc_better_count": 93,
+      "sc_worse_count": 70,
+      "scf_better_count": 116,
+      "scf_worse_count": 67
+    },
+    "e5-base": {
+      "n_eval": 247,
+      "sc_better_pct": 44.12955465587044,
+      "scf_better_pct": 48.178137651821864,
+      "scf_vs_sc_better_pct": 33.60323886639676,
+      "sc_better_count": 109,
+      "sc_worse_count": 78,
+      "scf_better_count": 119,
+      "scf_worse_count": 81
+    },
+    "e5-large": {
+      "n_eval": 253,
+      "sc_better_pct": 46.640316205533594,
+      "scf_better_pct": 49.40711462450593,
+      "scf_vs_sc_better_pct": 33.99209486166008,
+      "sc_better_count": 118,
+      "sc_worse_count": 71,
+      "scf_better_count": 125,
+      "scf_worse_count": 73
+    },
+    "gte-base": {
+      "n_eval": 246,
+      "sc_better_pct": 44.3089430894309,
+      "scf_better_pct": 48.78048780487805,
+      "scf_vs_sc_better_pct": 30.89430894308943,
+      "sc_better_count": 109,
+      "sc_worse_count": 65,
+      "scf_better_count": 120,
+      "scf_worse_count": 60
+    },
+    "bge-large": {
+      "n_eval": 257,
+      "sc_better_pct": 47.47081712062257,
+      "scf_better_pct": 49.80544747081712,
+      "scf_vs_sc_better_pct": 29.571984435797667,
+      "sc_better_count": 122,
+      "sc_worse_count": 63,
+      "scf_better_count": 128,
+      "scf_worse_count": 69
+    },
+    "small": {
+      "n_eval": 253,
+      "sc_better_pct": 43.08300395256917,
+      "scf_better_pct": 45.059288537549406,
+      "scf_vs_sc_better_pct": 30.434782608695652,
+      "sc_better_count": 109,
+      "sc_worse_count": 77,
+      "scf_better_count": 114,
+      "scf_worse_count": 78
+    },
+    "nano": {
+      "n_eval": 254,
+      "sc_better_pct": 44.881889763779526,
+      "scf_better_pct": 46.06299212598425,
+      "scf_vs_sc_better_pct": 27.95275590551181,
+      "sc_better_count": 114,
+      "sc_worse_count": 78,
+      "scf_better_count": 117,
+      "scf_worse_count": 78
+    }
+  }
+}

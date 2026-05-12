@@ -1,0 +1,72 @@
+{
+  "jina-v5-small/NFCorpus": {
+    "baseline": 0.39782191435277636,
+    "n_q": 323,
+    "programs": {
+      "SC_pure": {
+        "prog_mean": 0.4196064507766817,
+        "delta_mean": 2.178453642390537
+      },
+      "SC_w_bm25=0.1": {
+        "prog_mean": 0.4277837408237191,
+        "delta_mean": 2.9961826470942707
+      }
+    }
+  },
+  "jina-v5-small/ArguAna": {
+    "baseline": 0.6496748942779641,
+    "n_q": 1406,
+    "programs": {
+      "SC_pure": {
+        "prog_mean": 0.6971218691266241,
+        "delta_mean": 4.744697484865992
+      },
+      "SC_w_bm25=0.1": {
+        "prog_mean": 0.6886891304009226,
+        "delta_mean": 3.9014236122958463
+      }
+    }
+  },
+  "jina-v5-small/SciFact": {
+    "baseline": 0.7674223495214504,
+    "n_q": 300,
+    "programs": {
+      "SC_pure": {
+        "prog_mean": 0.7679011297294531,
+        "delta_mean": 0.047878020800267984
+      },
+      "SC_w_bm25=0.1": {
+        "prog_mean": 0.7716404880329102,
+        "delta_mean": 0.42181385114599
+      }
+    }
+  },
+  "jina-v5-small/FiQA2018": {
+    "baseline": 0.49507050064540814,
+    "n_q": 648,
+    "programs": {
+      "SC_pure": {
+        "prog_mean": 0.48896836224010953,
+        "delta_mean": -0.6102138405298522
+      },
+      "SC_w_bm25=0.1": {
+        "prog_mean": 0.4946325486479722,
+        "delta_mean": -0.0437951997435929
+      }
+    }
+  },
+  "jina-v5-nano/NFCorpus": {
+    "baseline": 0.3879417595955545,
+    "n_q": 323,
+    "programs": {
+      "SC_pure": {
+        "prog_mean": 0.4070008488472492,
+        "delta_mean": 1.90590892516947
+      },
+      "SC_w_bm25=0.1": {
+        "prog_mean": 0.4115437669083307,
+        "delta_mean": 2.3602007312776245
+      }
+    }
+  }
+}

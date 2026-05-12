@@ -1,0 +1,16 @@
+{
+  "task": "SCIDOCS held-out, full-BEIR, cross-encoder e5-large",
+  "encoder": "intfloat/e5-large-v2",
+  "n_q": 1000,
+  "n_d": 25657,
+  "fusion_w": 0.1,
+  "dense_baseline": 0.20576037118537285,
+  "dense_softcentroid": 0.2134367295532341,
+  "dense_softcentroid_BM25_fusion": 0.2138868390991589,
+  "delta_SC_vs_base_pp": 0.7676358367861236,
+  "p_SC_vs_base": 0.0006,
+  "delta_fusion_vs_base_pp": 0.8126467913786045,
+  "p_fusion_vs_base": 0.0016,
+  "delta_fusion_vs_SC_pp": 0.045010954592480945,
+  "p_fusion_vs_SC": 0.8564
+}

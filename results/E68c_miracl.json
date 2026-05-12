@@ -1,0 +1,48 @@
+{
+  "task": "MIRACLRetrieval (subsampled to 25k corpus, gold docs preserved)",
+  "variant": "jina-embeddings-v5-text-small-retrieval",
+  "encoder_dim": 1024,
+  "corpus_cap": 25000,
+  "method_default": "SoftCentroid K=3 alpha=0.5 tau=0.05",
+  "stat_sig_protocol": "paired bootstrap, 10000 resamples",
+  "languages": {
+    "swa": {
+      "iso3": "swa",
+      "lang_name": "Swahili",
+      "full_corpus_size": 131924,
+      "n_q_full": 482,
+      "n_q_sampled": 200,
+      "n_d_subset": 25000,
+      "n_gold_in_subset": 1752,
+      "baseline_ndcg10": 0.7178,
+      "softcentroid_ndcg10": 0.7169,
+      "delta": -0.0009,
+      "delta_pct_pts": -0.09,
+      "p_value": 0.8788,
+      "significance": "ns"
+    },
+    "yor": {
+      "iso3": "yor",
+      "lang_name": "Yoruba",
+      "full_corpus_size": 49043,
+      "n_q_full": 119,
+      "n_q_sampled": 119,
+      "n_d_subset": 25000,
+      "n_gold_in_subset": 942,
+      "baseline_ndcg10": 0.8250,
+      "softcentroid_ndcg10": 0.8261,
+      "delta": 0.0010,
+      "delta_pct_pts": 0.10,
+      "p_value": 0.7732,
+      "significance": "ns"
+    }
+  },
+  "languages_attempted_and_aborted": {
+    "ben": {
+      "lang_name": "Bengali",
+      "full_corpus_size": 297265,
+      "reason_aborted": "GPU per-document encoding throughput dropped sharply (15+ min on 25k docs vs 3 min for swa/yor). Suspected long-text Bengali tokenization stretches encoder runtime beyond timeout; not a saturation question, an engineering one."
+    }
+  },
+  "interpretation": "Both fully-evaluated languages show non-significant SC delta on JINA-v5 (a deliberately multilingual encoder). The pattern is consistent with E48 (Quora) and the geometric-ceiling claim in the paper: when the encoder has already placed gold docs near the query in the cosine space, the centroid update has nothing to recover. The result is a private validation of the paper's stated limitation (multilingual coverage) rather than a paper-revision input."
+}

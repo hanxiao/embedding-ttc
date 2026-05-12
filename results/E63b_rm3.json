@@ -1,0 +1,14 @@
+{
+  "task": "NFCorpus",
+  "variant": "e5-base",
+  "n_q": 323,
+  "dense_baseline": 0.35564522912968266,
+  "bm25_only": 0.2666126287262494,
+  "best_rm3": 0.27563001668815695,
+  "best_rm3_config": {
+    "K_prf": 5,
+    "num_expand": 20,
+    "lambda": 0.6
+  },
+  "rm3_lift_vs_bm25": 0.009017387961907541
+}

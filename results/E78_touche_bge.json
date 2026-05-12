@@ -1,0 +1,18 @@
+{
+  "task": "Touche2020 (held-out, full-BEIR, corpus capped at 25k)",
+  "encoder": "BAAI/bge-large-en-v1.5",
+  "n_q": 49,
+  "n_d": 25000,
+  "fusion_w": 0.1,
+  "n_gold_docs_in_subset": 2099,
+  "dense_baseline": 0.4925163414676386,
+  "BM25_baseline": 0.5761775084345065,
+  "dense_softcentroid": 0.48486287147885526,
+  "dense_softcentroid_BM25_fusion": 0.5416278260858111,
+  "delta_SC_vs_base_pp": -0.7653469988783357,
+  "p_SC_vs_base": 0.462,
+  "delta_fusion_vs_base_pp": 4.911148461817244,
+  "p_fusion_vs_base": 0.0001,
+  "delta_fusion_vs_SC_pp": 5.6764954606955795,
+  "p_fusion_vs_SC": 0.0001
+}

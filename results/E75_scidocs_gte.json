@@ -1,0 +1,16 @@
+{
+  "task": "SCIDOCS held-out, full-BEIR, cross-encoder gte-base",
+  "encoder": "thenlper/gte-base",
+  "n_q": 1000,
+  "n_d": 25657,
+  "fusion_w": 0.1,
+  "dense_baseline": 0.23131837590416748,
+  "dense_softcentroid": 0.24001823770891237,
+  "dense_softcentroid_BM25_fusion": 0.24250981373406258,
+  "delta_SC_vs_base_pp": 0.8699861804744885,
+  "p_SC_vs_base": 0.0001,
+  "delta_fusion_vs_base_pp": 1.1191437829895095,
+  "p_fusion_vs_base": 0.0001,
+  "delta_fusion_vs_SC_pp": 0.24915760251502106,
+  "p_fusion_vs_SC": 0.3008
+}

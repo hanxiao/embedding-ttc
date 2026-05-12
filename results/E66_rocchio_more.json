@@ -1,0 +1,37 @@
+{
+  "task": "ArguAna",
+  "encoders": {
+    "gte-base": {
+      "baseline": 0.5734859449656415,
+      "best_rocchio_delta": 0.012495624703672529,
+      "best_K": 3,
+      "best_beta": 0.7,
+      "p_value": 0.0001,
+      "sig": "***"
+    },
+    "bge-large": {
+      "baseline": 0.6458555597176308,
+      "best_rocchio_delta": 0.011330611579851794,
+      "best_K": 3,
+      "best_beta": 0.5,
+      "p_value": 0.0001,
+      "sig": "***"
+    },
+    "small": {
+      "baseline": 0.6496748942779641,
+      "best_rocchio_delta": 0.009285607918664106,
+      "best_K": 3,
+      "best_beta": 0.5,
+      "p_value": 0.0002,
+      "sig": "***"
+    },
+    "nano": {
+      "baseline": 0.6585431406841091,
+      "best_rocchio_delta": 0.012162897652659843,
+      "best_K": 3,
+      "best_beta": 0.7,
+      "p_value": 0.0001,
+      "sig": "***"
+    }
+  }
+}

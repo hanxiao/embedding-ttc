@@ -1,0 +1,170 @@
+{
+  "e5-base/ArguAna": {
+    "baseline": 0.44696368185322505,
+    "n_q": 1406,
+    "programs": {
+      "Rocchio_K2_b01": {
+        "prog_mean": 0.47139340804847035,
+        "delta_mean": 2.442972619524528,
+        "p_value": 0.0001
+      },
+      "Rocchio_K2_b03": {
+        "prog_mean": 0.49511658642408407,
+        "delta_mean": 4.815290457085903,
+        "p_value": 0.0001
+      },
+      "Rocchio_K2_b05": {
+        "prog_mean": 0.5063234824482162,
+        "delta_mean": 5.935980059499126,
+        "p_value": 0.0001
+      },
+      "Rocchio_K3_b01": {
+        "prog_mean": 0.46498815396195653,
+        "delta_mean": 1.8024472108731542,
+        "p_value": 0.0001
+      },
+      "Rocchio_K3_b03": {
+        "prog_mean": 0.48751053166957864,
+        "delta_mean": 4.0546849816353685,
+        "p_value": 0.0001
+      },
+      "Rocchio_K3_b05": {
+        "prog_mean": 0.49564179701710465,
+        "delta_mean": 4.867811516387966,
+        "p_value": 0.0001
+      },
+      "Rocchio_K5_b01": {
+        "prog_mean": 0.4585946242978677,
+        "delta_mean": 1.1630942444642631,
+        "p_value": 0.0001
+      },
+      "Rocchio_K5_b03": {
+        "prog_mean": 0.4774492512104816,
+        "delta_mean": 3.0485569357256495,
+        "p_value": 0.0001
+      },
+      "Rocchio_K5_b05": {
+        "prog_mean": 0.48121325880673477,
+        "delta_mean": 3.424957695350978,
+        "p_value": 0.0001
+      },
+      "SoftCentroid_default": {
+        "prog_mean": 0.572361022828071,
+        "delta_mean": 12.539734097484596,
+        "p_value": 0.0001
+      }
+    }
+  },
+  "e5-base/FiQA2018": {
+    "baseline": 0.3984832357202391,
+    "n_q": 648,
+    "programs": {
+      "Rocchio_K2_b01": {
+        "prog_mean": 0.3984508097539571,
+        "delta_mean": -0.0032425966282056446,
+        "p_value": 0.9724
+      },
+      "Rocchio_K2_b03": {
+        "prog_mean": 0.3981671077361381,
+        "delta_mean": -0.03161279841010084,
+        "p_value": 0.913
+      },
+      "Rocchio_K2_b05": {
+        "prog_mean": 0.3960804034006248,
+        "delta_mean": -0.24028323196142368,
+        "p_value": 0.4704
+      },
+      "Rocchio_K3_b01": {
+        "prog_mean": 0.4028914122873831,
+        "delta_mean": 0.44081765671439843,
+        "p_value": 0.0482
+      },
+      "Rocchio_K3_b03": {
+        "prog_mean": 0.4021927933335354,
+        "delta_mean": 0.37095576132963964,
+        "p_value": 0.2382
+      },
+      "Rocchio_K3_b05": {
+        "prog_mean": 0.4011618207434843,
+        "delta_mean": 0.2678585023245245,
+        "p_value": 0.4792
+      },
+      "Rocchio_K5_b01": {
+        "prog_mean": 0.4021347407919823,
+        "delta_mean": 0.3651505071743229,
+        "p_value": 0.1194
+      },
+      "Rocchio_K5_b03": {
+        "prog_mean": 0.4025590713467961,
+        "delta_mean": 0.40758356265570145,
+        "p_value": 0.184
+      },
+      "Rocchio_K5_b05": {
+        "prog_mean": 0.39684068628018365,
+        "delta_mean": -0.16425494400554924,
+        "p_value": 0.681
+      },
+      "SoftCentroid_default": {
+        "prog_mean": 0.39862055128825125,
+        "delta_mean": 0.01373155680122223,
+        "p_value": 0.9666
+      }
+    }
+  },
+  "e5-base/SciFact": {
+    "baseline": 0.7204194162391754,
+    "n_q": 300,
+    "programs": {
+      "Rocchio_K2_b01": {
+        "prog_mean": 0.7236888857690744,
+        "delta_mean": 0.3269469529898869,
+        "p_value": 0.1282
+      },
+      "Rocchio_K2_b03": {
+        "prog_mean": 0.7279016663108208,
+        "delta_mean": 0.7482250071645191,
+        "p_value": 0.0366
+      },
+      "Rocchio_K2_b05": {
+        "prog_mean": 0.72485580482751,
+        "delta_mean": 0.4436388588334382,
+        "p_value": 0.2802
+      },
+      "Rocchio_K3_b01": {
+        "prog_mean": 0.7209483662479982,
+        "delta_mean": 0.05289500088226203,
+        "p_value": 0.807
+      },
+      "Rocchio_K3_b03": {
+        "prog_mean": 0.7201340393491019,
+        "delta_mean": -0.02853768900735152,
+        "p_value": 0.9186
+      },
+      "Rocchio_K3_b05": {
+        "prog_mean": 0.7242253597787878,
+        "delta_mean": 0.3805943539612268,
+        "p_value": 0.5222
+      },
+      "Rocchio_K5_b01": {
+        "prog_mean": 0.7193569435164479,
+        "delta_mean": -0.10624727227275914,
+        "p_value": 0.6624
+      },
+      "Rocchio_K5_b03": {
+        "prog_mean": 0.7177914432143451,
+        "delta_mean": -0.2627973024830396,
+        "p_value": 0.534
+      },
+      "Rocchio_K5_b05": {
+        "prog_mean": 0.7171243199111808,
+        "delta_mean": -0.3295096327994764,
+        "p_value": 0.5646
+      },
+      "SoftCentroid_default": {
+        "prog_mean": 0.7229508075160739,
+        "delta_mean": 0.253139127689837,
+        "p_value": 0.7112
+      }
+    }
+  }
+}

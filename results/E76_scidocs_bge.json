@@ -1,0 +1,16 @@
+{
+  "task": "SCIDOCS held-out, full-BEIR, cross-encoder bge-large",
+  "encoder": "BAAI/bge-large-en-v1.5",
+  "n_q": 1000,
+  "n_d": 25657,
+  "fusion_w": 0.1,
+  "dense_baseline": 0.2088244524661254,
+  "dense_softcentroid": 0.2176014562314867,
+  "dense_softcentroid_BM25_fusion": 0.23299129568581758,
+  "delta_SC_vs_base_pp": 0.877700376536128,
+  "p_SC_vs_base": 0.0002,
+  "delta_fusion_vs_base_pp": 2.4166843219692176,
+  "p_fusion_vs_base": 0.0001,
+  "delta_fusion_vs_SC_pp": 1.5389839454330896,
+  "p_fusion_vs_SC": 0.0001
+}

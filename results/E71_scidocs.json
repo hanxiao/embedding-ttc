@@ -1,0 +1,14 @@
+{
+  "task": "SCIDOCS (held-out, full-BEIR)",
+  "results": {
+    "e5-base": {
+      "n_q": 1000,
+      "n_d": 25657,
+      "baseline": 0.1864127253832349,
+      "softcentroid": 0.19182850391294853,
+      "delta_pct_pts": 0.5415778529713644,
+      "p_value": 0.0162,
+      "sig": "*"
+    }
+  }
+}
